@@ -37,10 +37,11 @@ pack (section 2) and cloud backup (section 3).
 Personal sticker packs turn photos of one person or pet into a sticker pack of that face. To
 make one:
 
-- **You choose 10–20 photos.** Before anything is uploaded, the app checks each photo on your
+- **You choose 5–8 photos.** Before anything is uploaded, the app checks each photo on your
   device for a clear face, using Google ML Kit face detection. That check runs locally and is not
   sent anywhere.
-- **The photos are uploaded** to Google Firebase Storage, along with the name you give the
+- **Four of them are uploaded** - the clearest, chosen on your device. The others never leave
+  it. They go to Google Firebase Storage, along with the name you give the
   pack and the style you picked.
 - **Our server sends the photos to Google Cloud Vertex AI**, which generates the sticker images.
   Vertex AI processes them on our behalf under Google Cloud's terms, which do not allow Google to
