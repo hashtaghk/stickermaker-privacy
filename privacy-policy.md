@@ -136,10 +136,11 @@ and we will delete it.
 ## 11. Keeping and deleting your data
 
 - **On your device:** uninstalling the app removes the stickers and settings it stored locally.
-- **Personal sticker packs:** the photos you uploaded and the generated stickers are kept so your
-  pack can be downloaded again. To have them deleted, email **admin@hashtaghk.com** with the
-  Google Play order number from your purchase receipt and roughly when you made the pack. We will
-  delete the photos and stickers for that account.
+- **Personal sticker packs:** the stickers we generated are kept so your pack can be downloaded
+  again. **The photos you uploaded are deleted automatically 30 days after the pack is made** -
+  you do not have to ask. To have a pack removed sooner, or to remove the stickers too, email
+  **admin@hashtaghk.com** with the Google Play order number from your purchase receipt and
+  roughly when you made the pack. We will delete the photos and stickers for that account.
 - **Cloud backup:** to delete backups you exported, email **admin@hashtaghk.com** from the address
   you signed in with and ask for deletion. We will delete the backup folder for that account.
 - **Purchase records** are kept for as long as needed to honour your credits and for our
